@@ -1,0 +1,17 @@
+Emergency-Traffic-Preemption-System/
+│
+├── app.py
+├── database.db
+├── requirements.txt
+│
+├── templates/
+│   ├── index.html
+│   ├── login.html
+│   ├── dashboard.html
+│   ├── admin.html
+│
+├── static/
+│   ├── style.css
+│   ├── script.js
+│
+└── traffic.db
